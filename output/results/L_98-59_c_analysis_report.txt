@@ -1,0 +1,37 @@
+============================================================
+       EXOPLANET CANDIDATE ANALYSIS REPORT
+============================================================
+
+Generated : 2026-07-01 10:07:52.330888
+
+TRANSIT PARAMETERS
+------------------------------
+Target          : L 98-59 c
+Period          : 3.6907 days
+Duration        : 0.0500 days
+Depth           : 0.001428
+SNR             : 0.0206
+Mean Flux       : 0.999991
+Flux Std Dev    : 0.000795
+Observations    : 17578
+
+TRANSIT SHAPE ANALYSIS
+------------------------------
+Shape Depth     : 0.004228
+Transit Width   : 0.006258
+Symmetry        : 0.00001743
+
+CLASSIFICATION
+------------------------------
+Prediction      : Likely Exoplanet Candidate
+Confidence      : 80%
+
+VALIDATION REASONS
+------------------------------
+• Weak transit signal
+• Transit depth within expected planetary range
+• Highly symmetric transit
+• Transit width is consistent with a planetary transit
+
+============================================================
+End of Report

@@ -1,0 +1,37 @@
+============================================================
+       EXOPLANET CANDIDATE ANALYSIS REPORT
+============================================================
+
+Generated : 2026-07-01 10:07:29.386402
+
+TRANSIT PARAMETERS
+------------------------------
+Target          : WASP-126 b
+Period          : 3.2879 days
+Duration        : 0.1300 days
+Depth           : 0.002514
+SNR             : 0.0671
+Mean Flux       : 0.999958
+Flux Std Dev    : 0.001419
+Observations    : 18278
+
+TRANSIT SHAPE ANALYSIS
+------------------------------
+Shape Depth     : 0.008230
+Transit Width   : 0.006839
+Symmetry        : 0.00015151
+
+CLASSIFICATION
+------------------------------
+Prediction      : Likely Exoplanet Candidate
+Confidence      : 90%
+
+VALIDATION REASONS
+------------------------------
+• Strong transit signal (high SNR)
+• Transit depth within expected planetary range
+• Moderately symmetric transit
+• Transit width is consistent with a planetary transit
+
+============================================================
+End of Report

@@ -1,0 +1,37 @@
+============================================================
+       EXOPLANET CANDIDATE ANALYSIS REPORT
+============================================================
+
+Generated : 2026-07-01 10:08:21.992231
+
+TRANSIT PARAMETERS
+------------------------------
+Target          : Pi Mensae c
+Period          : 6.2677 days
+Duration        : 0.1150 days
+Depth           : 0.000181
+SNR             : 0.0036
+Mean Flux       : 0.999998
+Flux Std Dev    : 0.000127
+Observations    : 18264
+
+TRANSIT SHAPE ANALYSIS
+------------------------------
+Shape Depth     : 0.001125
+Transit Width   : 0.000548
+Symmetry        : 0.00000267
+
+CLASSIFICATION
+------------------------------
+Prediction      : Likely Noise / False Positive
+Confidence      : 35%
+
+VALIDATION REASONS
+------------------------------
+• Weak transit signal
+• Transit depth outside common planetary range
+• Highly symmetric transit
+• Transit width appears unusual
+
+============================================================
+End of Report
